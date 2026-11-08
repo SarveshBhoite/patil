@@ -36,9 +36,9 @@ export default function Footer() {
             <Image
               src="/logo.png"
               alt="ELEVATE05 Logo"
-              width={180}
-              height={50}
-              className="h-10 w-auto object-contain"
+              width={48}
+              height={48}
+              className="w-11 h-11 object-contain rounded-xl"
             />
             <div>
               <span className="font-display text-2xl lg:text-3xl font-black tracking-[0.22em] text-[#F3F5F9] uppercase">

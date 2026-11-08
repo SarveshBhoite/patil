@@ -55,6 +55,14 @@ export default function Navbar() {
             className="flex-shrink-0 flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F59E0B] rounded-lg group"
             aria-label="ELEVATE05 — Home"
           >
+            <Image
+              src="/logo.png"
+              alt="ELEVATE05 Logo"
+              width={40}
+              height={40}
+              className="w-9 h-9 md:w-10 md:h-10 object-contain rounded-lg transition-transform group-hover:scale-105"
+              priority
+            />
             <span className="font-display text-xl md:text-2xl font-black tracking-[0.22em] text-[#F3F5F9] uppercase transition-colors group-hover:text-[#FDE68A]">
               ELEVATE05
             </span>
@@ -169,13 +177,13 @@ export default function Navbar() {
 
         {/* Mobile header row */}
         <div className="relative z-10 flex items-center justify-between px-6 py-4 border-b border-white/10">
-          <Link href="/" onClick={handleMobileLinkClick} aria-label="ELEVATE05 — Home" className="flex items-center gap-2.5">
+          <Link href="/" onClick={handleMobileLinkClick} aria-label="ELEVATE05 — Home" className="flex items-center gap-3">
             <Image
               src="/logo.png"
               alt="ELEVATE05 Logo"
-              width={140}
-              height={40}
-              className="h-8 w-auto object-contain"
+              width={36}
+              height={36}
+              className="w-9 h-9 object-contain rounded-lg"
             />
             <span className="font-display text-lg font-black tracking-[0.2em] text-[#F3F5F9] uppercase">
               ELEVATE05
