@@ -3,7 +3,7 @@ import { MetadataRoute } from 'next'
 import { CASE_STUDIES, SERVICES, INDUSTRIES } from "@/lib/constants";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://elevate05.com';
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.elevate05.com';
   
   const staticRoutes = ['', '/work', '/services', '/about', '/pricing', '/why', '/contact', '/process', '/industries', '/insights'].map((route) => ({
     url: `${baseUrl}${route}`,

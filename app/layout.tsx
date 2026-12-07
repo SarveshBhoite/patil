@@ -29,7 +29,7 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://elevate05.com";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.elevate05.com";
 
 export const metadata: Metadata = {
   title: {

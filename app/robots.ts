@@ -20,6 +20,6 @@ export default function robots(): MetadataRoute.Robots {
         allow: '/',
       },
     ],
-    sitemap: `${process.env.NEXT_PUBLIC_SITE_URL || 'https://elevate05.com'}/sitemap.xml`,
+    sitemap: `${process.env.NEXT_PUBLIC_SITE_URL || 'https://www.elevate05.com'}/sitemap.xml`,
   }
 }
