@@ -11,6 +11,28 @@ export default function ContactSection() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    if (!formRef.current) return;
+
+    const data = new FormData(formRef.current);
+    const firstName = (data.get("firstName") as string)?.trim() || "";
+    const lastName = (data.get("lastName") as string)?.trim() || "";
+    const email = (data.get("email") as string)?.trim() || "";
+    const company = (data.get("company") as string)?.trim() || "";
+    const subject = (data.get("subject") as string)?.trim() || "";
+    const message = (data.get("message") as string)?.trim() || "";
+
+    const fullName = [firstName, lastName].filter(Boolean).join(" ") || "Not provided";
+    const lines = [
+      `*New Project Inquiry — ELEVATE05*`,
+      `*Name:* ${fullName}`,
+      `*Email:* ${email || "Not provided"}`,
+      company ? `*Company:* ${company}` : "",
+      subject ? `*Project Focus:* ${subject}` : "",
+      message ? `*Project Scope:* ${message}` : "",
+    ].filter(Boolean);
+
+    const whatsappUrl = `https://wa.me/917030265985?text=${encodeURIComponent(lines.join("\n"))}`;
+    window.open(whatsappUrl, "_blank", "noopener,noreferrer");
     setSubmitted(true);
   };
 

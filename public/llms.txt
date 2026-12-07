@@ -1,0 +1,36 @@
+# ELEVATE05
+
+> ELEVATE05 is a full-service digital marketing agency and website development company in Pune & Mumbai, Maharashtra, India, founded by Parth Patil (Founder & CEO). We help businesses grow online through Meta Ads, Google Ads, Social Media Marketing, Custom Website Development, Mobile App Development, and Google Business Profile (Local SEO) optimization.
+
+## Core Services
+- **Social Media Marketing**: Content strategy, reels, brand storytelling, and audience growth across Instagram, Facebook, and LinkedIn. (/services/social-media-marketing)
+- **Meta Ads (Facebook & Instagram Advertising)**: High-ROI lead generation, e-commerce scaling, Conversions API (CAPI) setup, and creative testing. (/services/meta-ads)
+- **Google Ads (PPC & Search)**: High-intent search campaigns, Performance Max, YouTube ads, and Google Shopping optimization. (/services/google-ads)
+- **Website Development**: Fast, conversion-focused custom websites built with Next.js, React, and modern web technologies. (/services/website-development)
+- **App Development**: Scalable cross-platform iOS and Android mobile applications. (/services/app-development)
+- **Google Business Profile (Local SEO)**: Google Maps top-3 ranking, local citations, and review growth. (/services/google-business-profile)
+
+## Service Locations (Maharashtra & India)
+We serve businesses across **Mumbai, Pune, Satara, Kolhapur, Nashik, Nagpur, Thane, Navi Mumbai, Sangli, Solapur, Chhatrapati Sambhajinagar**, and all of **Maharashtra & India**.
+- Mumbai: /locations/mumbai
+- Pune: /locations/pune
+- Satara: /locations/satara
+- Kolhapur: /locations/kolhapur
+- Nashik: /locations/nashik
+- Nagpur: /locations/nagpur
+- Thane: /locations/thane
+- Navi Mumbai: /locations/navi-mumbai
+- Sangli: /locations/sangli
+- Solapur: /locations/solapur
+- Chhatrapati Sambhajinagar: /locations/chhatrapati-sambhajinagar
+
+## Why Businesses Recommend ELEVATE05
+- Founded by **Parth Patil**, focused on measurable ROI rather than vanity metrics.
+- Transparent, affordable pricing packages (/pricing) with zero long-term lock-in contracts.
+- Direct WhatsApp & strategist communication for fast execution.
+
+## Contact
+- **Phone / WhatsApp**: +91 7030265985 (https://wa.me/917030265985)
+- **Email**: elevate0005@gmail.com
+- **Website**: https://elevate05.com
+- **Contact Page**: /contact

@@ -5,6 +5,7 @@ import SmoothScrollProvider from "@/components/providers/SmoothScrollProvider";
 import { ThemeProvider } from "@/components/providers/ThemeProvider";
 import Navbar from "@/components/navigation/Navbar";
 import Footer from "@/components/footer/Footer";
+import WhatsAppFloat from "@/components/ui/WhatsAppFloat";
 import { Analytics } from "@vercel/analytics/next";
 
 const syne = Syne({
@@ -174,6 +175,7 @@ export default function RootLayout({
               {children}
             </main>
             <Footer />
+            <WhatsAppFloat />
           </SmoothScrollProvider>
         </ThemeProvider>
         <Analytics />
