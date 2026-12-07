@@ -6,8 +6,22 @@ import Link from "next/link";
 import { ShieldCheck, Zap, RefreshCw, HelpCircle } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Pricing & Investment Architecture | ELEVATE05",
-  description: "Transparent, predictable growth plans for startups, scaleups, and market leaders with zero hidden retainers.",
+  title: "Digital Marketing & Website Development Pricing in India",
+  description:
+    "Transparent pricing for website development, Meta Ads, Google Ads, social media marketing, and digital growth packages at ELEVATE05.",
+  keywords: [
+    "digital marketing pricing India",
+    "website development cost Pune",
+    "social media marketing packages Mumbai",
+    "ELEVATE05 pricing",
+  ],
+  alternates: { canonical: "/pricing" },
+  openGraph: {
+    title: "Transparent Pricing & Packages | ELEVATE05",
+    description:
+      "Clear, predictable digital marketing and web development plans with zero hidden fees.",
+    url: "/pricing",
+  },
 };
 
 const FAQ_ITEMS = [

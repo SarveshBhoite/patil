@@ -188,6 +188,33 @@ export default function Footer() {
 
         </div>
 
+        {/* ── Regional SEO Links Strip ── */}
+        <div className="py-6 border-t border-white/[0.06] flex flex-wrap items-center gap-x-5 gap-y-2 text-[11px] font-mono text-[#626C82]">
+          <span className="text-[#FDE68A] uppercase tracking-wider font-bold">Locations:</span>
+          {[
+            { name: "Mumbai", slug: "mumbai" },
+            { name: "Pune", slug: "pune" },
+            { name: "Satara", slug: "satara" },
+            { name: "Kolhapur", slug: "kolhapur" },
+            { name: "Nashik", slug: "nashik" },
+            { name: "Nagpur", slug: "nagpur" },
+            { name: "Thane", slug: "thane" },
+            { name: "Navi Mumbai", slug: "navi-mumbai" },
+            { name: "Sangli", slug: "sangli" },
+            { name: "Solapur", slug: "solapur" },
+            { name: "Chhatrapati Sambhajinagar", slug: "chhatrapati-sambhajinagar" },
+            { name: "Maharashtra", slug: "maharashtra" },
+          ].map((loc) => (
+            <Link
+              key={loc.slug}
+              href={`/locations/${loc.slug}`}
+              className="hover:text-[#FDE68A] transition-colors"
+            >
+              {loc.name}
+            </Link>
+          ))}
+        </div>
+
         {/* ── Bottom Strip: Legal & Watermark ── */}
         <div className="pt-8 border-t border-white/[0.08] flex flex-col md:flex-row items-center justify-between gap-4 text-xs font-mono text-[#626C82]">
           <p>

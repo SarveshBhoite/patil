@@ -6,8 +6,22 @@ import Link from "next/link";
 import { ArrowUpRight, TrendingUp, DollarSign, Award, Target } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Case Studies & Digital Growth Work | ELEVATE05",
-  description: "Explore how we turn digital attention into measurable business growth through digital strategy, performance marketing, and high-conversion web development.",
+  title: "Case Studies & Digital Marketing Results",
+  description:
+    "See how ELEVATE05 helps brands scale with proven ROI, lead generation, website conversions, and performance marketing case studies.",
+  keywords: [
+    "digital marketing case studies",
+    "website development portfolio Pune",
+    "Meta ads results India",
+    "ELEVATE05 client work",
+  ],
+  alternates: { canonical: "/work" },
+  openGraph: {
+    title: "Case Studies & Client Results | ELEVATE05",
+    description:
+      "Real business growth through digital strategy, performance marketing, and high-converting web development.",
+    url: "/work",
+  },
 };
 
 const STATS_BANNER = [

@@ -95,12 +95,25 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const service = SERVICES.find((s) => s.slug === slug);
   
   if (!service) {
-    return { title: "Service Not Found | LeadSpire Digitals" };
+    return { title: "Service Not Found" };
   }
 
   return {
-    title: `${service.title} | Systems & Capabilities | LeadSpire Digitals`,
-    description: service.description,
+    title: `${service.title} in Pune & Mumbai | ${service.title} Agency`,
+    description: `${service.description} Partner with ELEVATE05 in Pune, Mumbai, and Maharashtra for measurable ${service.title.toLowerCase()} results.`,
+    keywords: [
+      `${service.title} Pune`,
+      `${service.title} Mumbai`,
+      `${service.title} agency Maharashtra`,
+      `best ${service.title.toLowerCase()} services India`,
+      "ELEVATE05",
+    ],
+    alternates: { canonical: `/services/${service.slug}` },
+    openGraph: {
+      title: `${service.title} Services | ELEVATE05`,
+      description: service.description,
+      url: `/services/${service.slug}`,
+    },
   };
 }
 
@@ -285,6 +298,41 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
               ))}
             </div>
 
+          </div>
+        </div>
+      </section>
+
+      {/* ── Regional Availability Across Maharashtra ── */}
+      <section className="py-14 md:py-18 relative border-b border-white/[0.06] bg-[#0A0C13]">
+        <div className="max-w-[1400px] mx-auto px-6 md:px-12">
+          <h3 className="font-display text-2xl md:text-3xl font-extrabold text-[#F3F5F9] mb-3">
+            {service.title} Across Maharashtra
+          </h3>
+          <p className="text-sm md:text-base text-[#9DA6BA] leading-relaxed max-w-4xl mb-6">
+            Looking for trusted <strong className="text-[#F3F5F9]">{service.title.toLowerCase()}</strong> in{" "}
+            <strong className="text-[#F3F5F9]">Mumbai, Pune, Satara, Kolhapur, Nashik, Nagpur, Thane, Navi Mumbai, Sangli, or Solapur</strong>?
+            ELEVATE05 delivers dedicated {service.title.toLowerCase()} campaigns, transparent reporting, and measurable ROI for businesses across Maharashtra and India.
+          </p>
+          <div className="flex flex-wrap gap-2">
+            {[
+              { name: "Mumbai", slug: "mumbai" },
+              { name: "Pune", slug: "pune" },
+              { name: "Satara", slug: "satara" },
+              { name: "Kolhapur", slug: "kolhapur" },
+              { name: "Nashik", slug: "nashik" },
+              { name: "Nagpur", slug: "nagpur" },
+              { name: "Thane", slug: "thane" },
+              { name: "Sangli", slug: "sangli" },
+              { name: "Solapur", slug: "solapur" },
+            ].map((c) => (
+              <Link
+                key={c.slug}
+                href={`/locations/${c.slug}`}
+                className="px-3.5 py-1.5 rounded-full text-xs font-mono bg-[#07080C] border border-white/[0.08] text-[#9DA6BA] hover:text-[#FDE68A] hover:border-[#F59E0B]/40 transition-all"
+              >
+                {service.title} in {c.name}
+              </Link>
+            ))}
           </div>
         </div>
       </section>

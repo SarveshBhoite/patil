@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: ['/private/', '/admin/', '/drafts/'],
     },
-    sitemap: `${process.env.NEXT_PUBLIC_SITE_URL || 'https://leadspire.digital'}/sitemap.xml`,
+    sitemap: `${process.env.NEXT_PUBLIC_SITE_URL || 'https://elevate05.com'}/sitemap.xml`,
   }
 }

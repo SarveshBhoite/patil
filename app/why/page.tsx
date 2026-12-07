@@ -6,8 +6,21 @@ import Link from "next/link";
 import { ShieldCheck, Zap, Award, Target, Rocket } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Why ELEVATE05? | Strategic Asymmetry",
-  description: "Discover the architectural, technical, and strategic advantages that make ELEVATE05 the preferred growth partner for visionary founders.",
+  title: "Why Choose ELEVATE05 | Digital Growth Partner in Pune & Mumbai",
+  description:
+    "Discover why growing brands in Pune, Mumbai, and across India choose ELEVATE05 for agile execution, transparent ROI, and high-converting digital systems.",
+  keywords: [
+    "best digital marketing agency Pune",
+    "why choose ELEVATE05",
+    "ROI focused marketing agency Mumbai",
+  ],
+  alternates: { canonical: "/why" },
+  openGraph: {
+    title: "Why Choose ELEVATE05 | Strategic Digital Growth",
+    description:
+      "Agile execution, senior strategists, and measurable commercial outcomes for ambitious brands.",
+    url: "/why",
+  },
 };
 
 const DIFFERENTIATORS = [

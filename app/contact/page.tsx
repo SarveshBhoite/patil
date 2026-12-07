@@ -4,8 +4,22 @@ import ContactSection from "@/components/contact/ContactSection";
 import { Clock, ShieldCheck, Mail, Phone, MessageSquare } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Initiate Partnership | ELEVATE05",
-  description: "Ready to scale your business? Connect directly with ELEVATE05 growth architects for a strategic evaluation.",
+  title: "Contact Us | Book a Digital Marketing Consultation in Pune & Mumbai",
+  description:
+    "Contact ELEVATE05 at +91 7030265985 or elevate0005@gmail.com. Serving Pune, Mumbai, and Maharashtra for digital marketing, Meta Ads, Google Ads, and website development.",
+  keywords: [
+    "contact ELEVATE05",
+    "digital marketing consultation Pune",
+    "hire website developer Mumbai",
+    "digital marketing agency near me Maharashtra",
+  ],
+  alternates: { canonical: "/contact" },
+  openGraph: {
+    title: "Contact ELEVATE05 | Pune & Mumbai",
+    description:
+      "Ready to grow your business online? Connect with ELEVATE05 for digital marketing, ads, and website development.",
+    url: "/contact",
+  },
 };
 
 export default function ContactPage() {

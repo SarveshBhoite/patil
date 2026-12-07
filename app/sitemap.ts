@@ -3,9 +3,9 @@ import { MetadataRoute } from 'next'
 import { CASE_STUDIES, SERVICES, INDUSTRIES } from "@/lib/constants";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://leadspire.digital';
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://elevate05.com';
   
-  const staticRoutes = ['', '/work', '/services', '/about', '/process', '/industries', '/insights', '/contact'].map((route) => ({
+  const staticRoutes = ['', '/work', '/services', '/about', '/pricing', '/why', '/contact', '/process', '/industries', '/insights'].map((route) => ({
     url: `${baseUrl}${route}`,
     lastModified: new Date(),
     changeFrequency: 'weekly' as const,
@@ -33,5 +33,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  return [...staticRoutes, ...caseStudyRoutes, ...serviceRoutes, ...industryRoutes];
+  const locationCities = [
+    'mumbai', 'pune', 'satara', 'kolhapur', 'nashik', 'nagpur',
+    'thane', 'navi-mumbai', 'sangli', 'solapur', 'chhatrapati-sambhajinagar', 'maharashtra'
+  ];
+
+  const locationRoutes = locationCities.map((city) => ({
+    url: `${baseUrl}/locations/${city}`,
+    lastModified: new Date(),
+    changeFrequency: 'monthly' as const,
+    priority: 0.85,
+  }));
+
+  return [...staticRoutes, ...caseStudyRoutes, ...serviceRoutes, ...industryRoutes, ...locationRoutes];
 }

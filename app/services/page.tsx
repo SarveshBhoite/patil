@@ -7,8 +7,24 @@ import CTASection from "@/components/cta/CTASection";
 import { SERVICES } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "Digital Marketing & Growth Systems | ELEVATE05",
-  description: "Explore our integrated systems: performance advertising, conversion web architectures, search dominance, and lifecycle funnels.",
+  title: "Digital Marketing & Web Development Services in Pune & Mumbai",
+  description:
+    "Explore ELEVATE05 services: Meta Ads, Google Ads, Social Media Marketing, Website Development, Mobile App Development, and Google Business Profile optimization in Pune & Mumbai.",
+  keywords: [
+    "digital marketing services Pune",
+    "website development services Mumbai",
+    "Meta ads management India",
+    "Google ads agency Pune",
+    "social media marketing services",
+    "Google Business Profile optimization",
+  ],
+  alternates: { canonical: "/services" },
+  openGraph: {
+    title: "Digital Marketing & Web Development Services | ELEVATE05",
+    description:
+      "Full-stack digital growth services: Meta Ads, Google Ads, Social Media, Website & App Development, and Local SEO.",
+    url: "/services",
+  },
 };
 
 const SERVICE_ICONS: Record<string, React.ComponentType<{ className?: string }>> = {
@@ -149,6 +165,53 @@ export default function ServicesPage() {
             </div>
           </div>
 
+        </div>
+      </section>
+
+      {/* ── Maharashtra Regional Coverage ── */}
+      <section className="py-16 md:py-20 relative border-b border-white/[0.06] bg-[#07080C]">
+        <div className="max-w-[1400px] mx-auto px-6 md:px-12">
+          <div className="max-w-3xl mb-8">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#11141E] border border-[#F59E0B]/25 mb-3">
+              <span className="w-1.5 h-1.5 rounded-full bg-[#F59E0B]" />
+              <span className="text-[11px] font-mono font-bold tracking-widest text-[#FDE68A] uppercase">
+                Maharashtra Coverage
+              </span>
+            </div>
+            <h3 className="font-display text-2xl md:text-3xl font-extrabold text-[#F3F5F9] tracking-tight mb-3">
+              Digital Marketing &amp; Web Development Across Maharashtra
+            </h3>
+            <p className="text-sm md:text-base text-[#9DA6BA] leading-relaxed">
+              ELEVATE05 partners with ambitious businesses, startups, clinics, real estate brands, and retail stores across{" "}
+              <strong className="text-[#F3F5F9]">Mumbai, Pune, Satara, Kolhapur, Nashik, Nagpur, Thane, Navi Mumbai, Sangli, Solapur, and Chhatrapati Sambhajinagar</strong>{" "}
+              to deliver high-converting websites, Meta Ads, Google Ads, social media marketing, and local SEO.
+            </p>
+          </div>
+
+          <div className="flex flex-wrap gap-2.5">
+            {[
+              { name: "Mumbai", slug: "mumbai" },
+              { name: "Pune", slug: "pune" },
+              { name: "Satara", slug: "satara" },
+              { name: "Kolhapur", slug: "kolhapur" },
+              { name: "Nashik", slug: "nashik" },
+              { name: "Nagpur", slug: "nagpur" },
+              { name: "Thane", slug: "thane" },
+              { name: "Navi Mumbai", slug: "navi-mumbai" },
+              { name: "Sangli", slug: "sangli" },
+              { name: "Solapur", slug: "solapur" },
+              { name: "Chhatrapati Sambhajinagar", slug: "chhatrapati-sambhajinagar" },
+              { name: "All Maharashtra", slug: "maharashtra" },
+            ].map((city) => (
+              <Link
+                key={city.slug}
+                href={`/locations/${city.slug}`}
+                className="px-4 py-2 rounded-full text-xs font-mono bg-[#0D0F17] border border-white/[0.08] text-[#9DA6BA] hover:text-[#FDE68A] hover:border-[#F59E0B]/40 transition-all"
+              >
+                {city.name}
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
 

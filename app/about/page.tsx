@@ -6,8 +6,23 @@ import { Shield, Sparkles, TrendingUp, Target, Users, Zap, CheckCircle2, Award, 
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "About Us | ELEVATE05",
-  description: "Learn about our philosophy, engineering values, and how we architect digital growth engines.",
+  title: "About Us | Digital Marketing Agency in Pune & Mumbai",
+  description:
+    "Learn about ELEVATE05, founded by Parth Patil. We help businesses in Pune, Mumbai, and across India grow through creative digital marketing, custom websites, and performance ads.",
+  keywords: [
+    "about ELEVATE05",
+    "Parth Patil digital marketing",
+    "digital marketing agency Pune",
+    "digital marketing agency Mumbai",
+    "creative digital agency Maharashtra",
+  ],
+  alternates: { canonical: "/about" },
+  openGraph: {
+    title: "About ELEVATE05 | Founded by Parth Patil",
+    description:
+      "We help businesses grow, connect, and stand out in the digital world through creative thinking, innovative strategies, and meaningful results.",
+    url: "/about",
+  },
 };
 
 const PILLARS = [
